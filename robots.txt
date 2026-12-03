@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://eminseyrek.github.io/2wins-site/sitemap.xml
